@@ -9,7 +9,7 @@
   <a href="https://substack.com/@vinodanbalagan"><img src="https://img.shields.io/badge/The%20Meta%20Gradient-1f2328?style=flat-square" alt="The Meta Gradient"></a>
 </p>
 
-<p align="center"><i>I study what models actually learn, and what they need to remember.</i></p>
+<p align="center"><i>Building world models for robots, and measuring when to trust them.</i></p>
 
 ---
 
