@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="NOTCH · WHAT SHOULD A ROBOT REMEMBER?">
+  <style>
+    .mono { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; letter-spacing: 1.8px; }
+    .small { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; }
+    .big { font: 500 64px Georgia, 'Times New Roman', serif; fill: #16161a; }
+    .serif { font: 22px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+    .ser-s { font: 17px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+    .oldp { animation: fadeOld 7s ease-in-out infinite; }
+    .newp { animation: fadeNew 7s ease-in-out infinite; }
+    .slot1 { animation: fadeNew 7s ease-in-out infinite; }
+    @keyframes fadeOld { 0%,40% { opacity: 1 } 55%,100% { opacity: .15 } }
+    @keyframes fadeNew { 0%,45% { opacity: 0 } 58%,92% { opacity: 1 } 100% { opacity: 0 } }
+  </style>
+  <rect x="1" y="1" width="798" height="448" rx="18" fill="#fbfbfa" stroke="#e2e2e7" stroke-width="2"/>
+  <text x="36" y="52" class="mono">NOTCH · WHAT SHOULD A ROBOT REMEMBER?</text>
+
+  <!-- scene -->
+  <rect x="36" y="80" width="470" height="330" rx="12" fill="#ffffff" stroke="#e2e2e7"/>
+  <rect x="300" y="130" width="34" height="230" rx="4" fill="#ececef"/>
+  <text x="301" y="122" class="small">wall</text>
+  <!-- distractor drifting: surprising, plan unchanged -->
+  <circle r="11" fill="none" stroke="#2f4f7f" stroke-width="2.5" stroke-dasharray="4 3">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M 120 140 C 180 120, 220 170, 160 190 C 110 205, 90 160, 120 140"/>
+  </circle>
+  <text style="fill:#2f4f7f" x="70" y="250" class="small">distractor: surprising,</text>
+  <text style="fill:#2f4f7f" x="70" y="268" class="small">plan unchanged</text>
+  <!-- target behind the wall -->
+  <rect x="400" y="300" width="28" height="28" rx="3" fill="#16161a"/>
+  <!-- old plan and new plan -->
+  <path d="M 90 360 C 200 360, 300 380, 405 250" fill="none" stroke="#8b8b92" stroke-width="2" stroke-dasharray="6 6" class="oldp"/>
+  <path d="M 90 360 C 200 360, 330 400, 412 330" fill="none" stroke="#a8321c" stroke-width="2.6" stroke-dasharray="6 6" class="newp"/>
+  <circle cx="90" cy="360" r="9" fill="#a8321c"/>
+  <text x="372" y="236" class="small">old plan</text>
+  <text style="fill:#a8321c" x="250" y="402" class="small">plan changed → write</text>
+  <!-- memory -->
+  <text x="540" y="104" class="mono">MEMORY · 4 SLOTS</text>
+  <g transform="translate(540 122)">
+    <rect y="0"   width="224" height="56" rx="8" fill="#ffffff" stroke="#a8321c" stroke-width="2" class="slot1"/>
+    <rect x="16" y="16" width="24" height="24" rx="3" fill="#16161a" class="slot1"/>
+    <text style="fill:#4a4a50" x="54" y="34" class="small slot1">target moved</text>
+    <rect y="72"  width="224" height="56" rx="8" fill="none" stroke="#e2e2e7" stroke-dasharray="5 4"/>
+    <rect y="144" width="224" height="56" rx="8" fill="none" stroke="#e2e2e7" stroke-dasharray="5 4"/>
+    <rect y="216" width="224" height="56" rx="8" fill="none" stroke="#e2e2e7" stroke-dasharray="5 4"/>
+  </g>
+
+</svg>

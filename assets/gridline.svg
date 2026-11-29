@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="GRIDLINE AND PRISM · CHART QA">
+  <style>
+    .mono { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; letter-spacing: 1.8px; }
+    .small { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; }
+    .big { font: 500 64px Georgia, 'Times New Roman', serif; fill: #16161a; }
+    .serif { font: 22px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+    .ser-s { font: 17px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+
+  </style>
+  <rect x="1" y="1" width="798" height="448" rx="18" fill="#fbfbfa" stroke="#e2e2e7" stroke-width="2"/>
+  <text x="36" y="52" class="mono">GRIDLINE AND PRISM · CHART QA</text>
+
+  <g transform="translate(36 90)">
+    <rect width="380" height="250" rx="12" fill="#ffffff" stroke="#e2e2e7"/>
+    <line x1="40" y1="210" x2="350" y2="210" stroke="#8b8b92"/>
+    <line x1="40" y1="40" x2="40" y2="210" stroke="#8b8b92"/>
+    <path d="M 32 150 l 16 -6 M 32 158 l 16 -6" stroke="#8b8b92"/>
+    <text x="8" y="214" class="small">40</text>
+    <rect x="70"  y="70"  width="50" height="140" fill="#16161a"/>
+    <rect x="140" y="62"  width="50" height="148" fill="#16161a"/>
+    <rect x="210" y="160" width="50" height="50"  fill="#c9c9cf"/>
+    <rect x="280" y="66"  width="50" height="144" fill="#16161a"/>
+    <text style="fill:#a8321c" x="64" y="58" class="small">near-tie</text>
+    <text x="200" y="240" class="small">truncated axis</text>
+  </g>
+  <text x="460" y="150" class="big" style="font-size:50px">62% → 24%</text>
+  <text x="462" y="190" class="ser-s">win rate, same base model,</text>
+  <text x="462" y="216" class="ser-s">as test charts got harder</text>
+  <text x="462" y="290" class="small">LoRA on Gemma-3-27B and Qwen3.5-9B</text>
+  <text style="fill:#a8321c" x="462" y="314" class="small">2nd place · AutoScientist Challenge</text>
+
+</svg>

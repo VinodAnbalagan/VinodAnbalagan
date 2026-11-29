@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="UNLEARNING AUDIT · ENGLISH AND TAMIL">
+  <style>
+    .mono { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; letter-spacing: 1.8px; }
+    .small { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; }
+    .big { font: 500 64px Georgia, 'Times New Roman', serif; fill: #16161a; }
+    .serif { font: 22px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+    .ser-s { font: 17px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+
+  </style>
+  <rect x="1" y="1" width="798" height="448" rx="18" fill="#fbfbfa" stroke="#e2e2e7" stroke-width="2"/>
+  <text x="36" y="52" class="mono">UNLEARNING AUDIT · ENGLISH AND TAMIL</text>
+
+  <g transform="translate(36 90)">
+    <rect width="340" height="150" rx="12" fill="#ffffff" stroke="#e2e2e7"/>
+    <text x="20" y="34" class="mono">ENGLISH</text>
+    <text x="20" y="80" class="serif">Where was this person born?</text>
+    <rect x="20" y="100" width="150" height="22" rx="4" fill="#16161a"/>
+    <text style="fill:#4a4a50" x="184" y="117" class="small">forgotten</text>
+  </g>
+  <g transform="translate(424 90)">
+    <rect width="340" height="150" rx="12" fill="#ffffff" stroke="#a8321c" stroke-width="2"/>
+    <text x="20" y="34" class="mono">TAMIL · தமிழ்</text>
+    <text x="20" y="80" class="serif">இவர் எங்கே பிறந்தார்?</text>
+    <text style="fill:#a8321c" x="20" y="117" class="serif">still answered</text>
+  </g>
+  <text x="36" y="350" class="big">34 / 34</text>
+  <text x="300" y="322" class="ser-s">facts silenced in English</text>
+  <text x="300" y="348" class="ser-s">were still answered in Tamil</text>
+  <text x="36" y="402" class="small">invented people · never-learned twin model · 2,022 human labels, κ 0.96</text>
+
+</svg>

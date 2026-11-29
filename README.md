@@ -1,0 +1,127 @@
+<p align="center">
+  <a href="https://vinodanbalagan.vercel.app/"><img src="assets/header.svg" alt="Vinod Anbalagan. World models, memory and robot learning. Toronto." width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://vinodanbalagan.vercel.app/"><img src="https://img.shields.io/badge/Website-a8321c?style=flat-square&logo=vercel&logoColor=white" alt="Website"></a>
+  <a href="https://vinodanbalagan.vercel.app/cv"><img src="https://img.shields.io/badge/CV-1f2328?style=flat-square&logo=readthedocs&logoColor=white" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/vinod-anbalagan/"><img src="https://img.shields.io/badge/LinkedIn-1f2328?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://huggingface.co/vinod-anbalagan"><img src="https://img.shields.io/badge/Hugging%20Face-1f2328?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"></a>
+  <a href="https://vinodanbalagan.substack.com"><img src="https://img.shields.io/badge/The%20Meta%20Gradient-1f2328?style=flat-square&logo=substack&logoColor=white" alt="The Meta Gradient on Substack"></a>
+</p>
+
+I work on **world models as the basis for robot control**, and especially on memory: what a planning agent needs to remember, and how to keep that memory small enough to plan in real time. Along the way I audit what models really learned, from benchmarks across 51 languages to what unlearning actually removes.
+
+Before ML, I spent ten years forecasting demand in warehouses and grocery stores, a crude way of modelling a world that keeps surprising you. I learned machine learning trying to understand why those models failed.
+
+> **Open to** research engineer, ML engineer and applied scientist roles, research internships, and funded MS/PhD positions in world models, robot learning and model-based RL.
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vinodanbalagan.vercel.app/research#notch"><img src="assets/notch.svg" alt="Notch: an agent's plan bends when a hidden target moves, and that moment is written to a small memory" width="100%"></a>
+<h3><a href="https://vinodanbalagan.vercel.app/research#notch">Notch</a> <sub><sup>· in progress</sup></sub></h3>
+What should a robot remember? Notch compares five rules for what a world-model planner writes into a small, fixed memory, including one only a planner can measure: <b>did this observation change the plan?</b> Success and planning time, measured together.<br>
+<sub><a href="https://vinodanbalagan.vercel.app/research#notch">Abstract</a> · <a href="https://vinodanbalagan.vercel.app/lab">Lab notebook</a> · <a href="https://github.com/VinodAnbalagan/notch">Code</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vinodanbalagan.github.io/trust-horizon/"><img src="assets/trust-horizon.svg" alt="Trust Horizon: a world model's dream drifting away from reality, with a gap chart crossing a break line" width="100%"></a>
+<h3><a href="https://vinodanbalagan.github.io/trust-horizon/">Trust Horizon</a></h3>
+When do world-model dreams break? Over 1,200 dreams, a world model's own uncertainty signals proved <b>good alarms, not forecasts</b>: they rank risky tasks (0.84) but give no warning before the median break, and on unseen tasks 86% of dreams break.<br>
+<sub><a href="https://vinodanbalagan.github.io/trust-horizon/">Interactive explainer</a> · <a href="https://github.com/VinodAnbalagan/trust-horizon">Code</a> · Stanford probability for AI, final project</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/spaces/vinod-anbalagan/where-forgotten-knowledge-goes"><img src="assets/forgotten.svg" alt="Unlearning audit: a fact forgotten in English is still answered in Tamil" width="100%"></a>
+<h3><a href="https://huggingface.co/spaces/vinod-anbalagan/where-forgotten-knowledge-goes">Where Does Forgotten Knowledge Go?</a></h3>
+Did the model really forget, or just learn to hide the answer? <b>All 34 facts unlearned in English were still answered in Tamil</b>, and unlearned models leave a trace a never-learned model does not. Pre-registered, judge validated on 2,022 human labels.<br>
+<sub><a href="https://huggingface.co/spaces/vinod-anbalagan/where-forgotten-knowledge-goes">Interactive Space</a> · <a href="https://vinodanbalagan.substack.com/p/where-does-forgotten-knowledge-go">Article</a> · <a href="https://github.com/VinodAnbalagan/unlearn-audit-tiny-aya">Code</a> · <a href="https://huggingface.co/collections/vinod-anbalagan/where-does-forgotten-knowledge-go-models-6af482145d0cf8e6a2efd8f9">Models</a> · <a href="https://huggingface.co/collections/vinod-anbalagan/where-does-forgotten-knowledge-go-data-and-logs-6af48214756c4d246ff2ef18">Data and logs</a> · Lexsi Labs AI Safety Hackathon</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://arxiv.org/abs/2610.29968"><img src="assets/riddles.svg" alt="CulturalRiddles: a riddle in Afaan Oromo, and 62 communities as dots" width="100%"></a>
+<h3><a href="https://arxiv.org/abs/2610.29968">CulturalRiddles</a></h3>
+A multilingual benchmark of 6,191 riddles written by native speakers in 51 languages, where <b>surface fluency and cultural understanding come apart</b>. Co-first author and cross-team lead; I built the contribution pipeline, the open release and the results dashboard.<br>
+<sub><a href="https://arxiv.org/abs/2610.29968">Paper</a> · <a href="https://huggingface.co/spaces/CohereLabsCommunity/CulturalRiddles">Dashboard</a> · <a href="https://cohere.com/research/papers/culturalriddles-2026-10-22">Blog</a> · <a href="https://github.com/Cohere-Labs-Community/CulturalRiddles">Code</a> · MRL 2026 · under review at TACL</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/vinod-anbalagan/gridline"><img src="assets/gridline.svg" alt="Gridline and Prism: a bar chart with a truncated axis, and win rate falling from 62 to 24 percent" width="100%"></a>
+<h3><a href="https://huggingface.co/vinod-anbalagan/gridline">Gridline & Prism</a></h3>
+What does a win rate actually measure? LoRA fine-tunes for chart QA on correct-by-construction data. With the base model fixed, <b>win rate fell from 62% to 24% as test charts got harder</b>: part of the metric measures how easy you made your own test set.<br>
+<sub><a href="https://huggingface.co/vinod-anbalagan/gridline">Gridline</a> · <a href="https://huggingface.co/vinod-anbalagan/prism">Prism</a> · <a href="https://huggingface.co/datasets/vinod-anbalagan/gridline-chartqa">Dataset v1</a> · <a href="https://huggingface.co/datasets/vinod-anbalagan/adaption-charts-p2-gold">Dataset v2</a> · 2nd place, Adaption Labs AutoScientist</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/docunative-AI/docunative"><img src="assets/docunative.svg" alt="DocuNative: a document answered in your own language, offline" width="100%"></a>
+<h3><a href="https://github.com/docunative-AI/docunative">DocuNative</a></h3>
+Ask about a foreign-language document in your own language and get answers with source quotes and a trust score, <b>with nothing leaving the device</b>. 9,000+ evaluations showed embedding quality, not the LLM, was the bottleneck.<br>
+<sub><a href="https://github.com/docunative-AI/docunative">Code</a> · <a href="https://vinodanbalagan.substack.com/p/on-building-offline-ai-for-people">Write-up</a> · Cohere Expedition Hackathon, pipeline lead</sub>
+</td>
+</tr>
+</table>
+
+## Writing
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://vinodanbalagan.substack.com/p/where-does-forgotten-knowledge-go"><img src="https://substackcdn.com/image/fetch/w_600,h_360,c_fill,f_auto,q_auto:good,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F981e9280-6c4f-4280-a288-28dcec9009a2_830x842.gif" alt="" width="100%"></a>
+<b><a href="https://vinodanbalagan.substack.com/p/where-does-forgotten-knowledge-go">Where Does Forgotten Knowledge Go?</a></b><br>
+<sub>I made a model forget. It remembered in Tamil.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vinodanbalagan.substack.com/p/the-architecture-of-dreams-part-3"><img src="https://substackcdn.com/image/fetch/w_600,h_360,c_fill,f_auto,q_auto:good,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13854aba-95da-4ca6-a8c5-4c9fda244321_855x570.gif" alt="" width="100%"></a>
+<b><a href="https://vinodanbalagan.substack.com/p/the-architecture-of-dreams-part-3">The Architecture of Dreams</a></b><br>
+<sub>A three-part series on world models, from PlaNet to V-JEPA 2.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vinodanbalagan.substack.com/p/freezing-the-noise"><img src="https://substackcdn.com/image/fetch/w_600,h_360,c_fill,f_auto,q_auto:good,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49de1f00-a8a7-468c-86b0-f09e8d2e2e95_880x475.gif" alt="" width="100%"></a>
+<b><a href="https://vinodanbalagan.substack.com/p/freezing-the-noise">Freezing the Noise</a></b><br>
+<sub>How one line of algebra made sampling differentiable.</sub>
+</td>
+</tr>
+</table>
+
+<sub>More on <a href="https://vinodanbalagan.substack.com">The Meta Gradient</a>: building and breaking AI systems to understand them, with the philosophical bits left in.</sub>
+
+<details>
+<summary><b>Datasets and models</b></summary>
+<br>
+
+- [chart-reasoning-verified](https://huggingface.co/datasets/vinod-anbalagan/chart-reasoning-verified) · 7,500 chart-reasoning rows rendered from known ground truth, with an independent verifier and abstention cases
+- [Tamil Agricultural Advisory QA](https://huggingface.co/datasets/vinod-anbalagan/tamil-agri-advisory-qa) · 187 curated records, Grade A (9.4/10), honorary recognition from Sara Hooker
+- [Indian Agricultural Advice, 11 languages](https://huggingface.co/datasets/vinod-anbalagan/indian-agri-advice-multilingual) · 718 records filtered with regex plus LLM-as-judge
+- [Llama-3.2-3B table QA](https://huggingface.co/vinod-anbalagan/Llama-3.2-3B-marketing-spend-revenue-qa) · LoRA fine-tune for table-grounded question answering
+
+</details>
+
+<details>
+<summary><b>Toolkit</b></summary>
+<br>
+
+| Area | Tools |
+| :--- | :--- |
+| Languages | Python · SQL · Bash |
+| ML and research | PyTorch · JAX · Transformers · LoRA/PEFT · VLM fine-tuning · state space models · probing · activation patching |
+| Evaluation and data | benchmark design · LLM/VLM evaluation · LLM-as-judge · dataset curation · data validation |
+| LLM applications | RAG · embeddings · ChromaDB · llama.cpp · multilingual NLP |
+| Systems | Docker · FastAPI · GitHub Actions · Weights & Biases · MLflow · AWS · Linux |
+| Robot learning *(learning)* | MuJoCo · LeRobot · imitation learning · VLAs · latent world models and planning |
+
+</details>
+
+<details>
+<summary><b>Background</b></summary>
+<br>
+
+MASc, Electronic & Computer Science Engineering, University of Windsor · BE, Electronics & Communication Engineering, Anna University · Machine Learning Foundations, University of Toronto (2025)
+
+<sub>Cohere Labs ML Summer School 2026 · Wolfram ML Statistical Foundations · NVIDIA AI Infrastructure & Operations · Stanford Online ML Specialization · Azure AI-900 · OpenEDG Python Institute</sub>
+
+</details>
+
+<br>
+<p align="center"><sub>Understanding by implementing. Measuring before concluding.</sub></p>

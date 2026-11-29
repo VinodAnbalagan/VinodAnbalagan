@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="CULTURALRIDDLES · 62 COMMUNITIES">
+  <style>
+    .mono { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; letter-spacing: 1.8px; }
+    .small { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; }
+    .big { font: 500 64px Georgia, 'Times New Roman', serif; fill: #16161a; }
+    .serif { font: 22px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+    .ser-s { font: 17px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+
+  </style>
+  <rect x="1" y="1" width="798" height="448" rx="18" fill="#fbfbfa" stroke="#e2e2e7" stroke-width="2"/>
+  <text x="36" y="52" class="mono">CULTURALRIDDLES · 62 COMMUNITIES</text>
+
+  <g transform="translate(36 86)">
+    <rect width="330" height="170" rx="14" fill="#ffffff" stroke="#e2e2e7"/>
+    <text x="22" y="48" class="serif" style="font-style:italic">“A narrow path on top</text>
+    <text x="22" y="80" class="serif" style="font-style:italic">of a mountain.”</text>
+    <text x="22" y="128" class="small">Afaan Oromo · Ethiopia</text>
+    <text style="fill:#a8321c" x="22" y="150" class="small">none of 28 models solved it</text>
+  </g>
+  <circle cx="420" cy="120" r="7" fill="#a8321c"/><circle cx="444" cy="120" r="7" fill="#d9d9de"/><circle cx="468" cy="120" r="7" fill="#d9d9de"/><circle cx="492" cy="120" r="7" fill="#d9d9de"/><circle cx="516" cy="120" r="7" fill="#a8321c"/><circle cx="540" cy="120" r="7" fill="#d9d9de"/><circle cx="564" cy="120" r="7" fill="#d9d9de"/><circle cx="588" cy="120" r="7" fill="#d9d9de"/><circle cx="612" cy="120" r="7" fill="#a8321c"/><circle cx="636" cy="120" r="7" fill="#d9d9de"/><circle cx="660" cy="120" r="7" fill="#d9d9de"/><circle cx="684" cy="120" r="7" fill="#d9d9de"/><circle cx="708" cy="120" r="7" fill="#d9d9de"/><circle cx="732" cy="120" r="7" fill="#d9d9de"/><circle cx="420" cy="150" r="7" fill="#d9d9de"/><circle cx="444" cy="150" r="7" fill="#a8321c"/><circle cx="468" cy="150" r="7" fill="#a8321c"/><circle cx="492" cy="150" r="7" fill="#d9d9de"/><circle cx="516" cy="150" r="7" fill="#d9d9de"/><circle cx="540" cy="150" r="7" fill="#d9d9de"/><circle cx="564" cy="150" r="7" fill="#d9d9de"/><circle cx="588" cy="150" r="7" fill="#d9d9de"/><circle cx="612" cy="150" r="7" fill="#d9d9de"/><circle cx="636" cy="150" r="7" fill="#a8321c"/><circle cx="660" cy="150" r="7" fill="#d9d9de"/><circle cx="684" cy="150" r="7" fill="#d9d9de"/><circle cx="708" cy="150" r="7" fill="#d9d9de"/><circle cx="732" cy="150" r="7" fill="#d9d9de"/><circle cx="420" cy="180" r="7" fill="#d9d9de"/><circle cx="444" cy="180" r="7" fill="#d9d9de"/><circle cx="468" cy="180" r="7" fill="#a8321c"/><circle cx="492" cy="180" r="7" fill="#d9d9de"/><circle cx="516" cy="180" r="7" fill="#d9d9de"/><circle cx="540" cy="180" r="7" fill="#d9d9de"/><circle cx="564" cy="180" r="7" fill="#a8321c"/><circle cx="588" cy="180" r="7" fill="#d9d9de"/><circle cx="612" cy="180" r="7" fill="#d9d9de"/><circle cx="636" cy="180" r="7" fill="#a8321c"/><circle cx="660" cy="180" r="7" fill="#a8321c"/><circle cx="684" cy="180" r="7" fill="#d9d9de"/><circle cx="708" cy="180" r="7" fill="#a8321c"/><circle cx="732" cy="180" r="7" fill="#d9d9de"/><circle cx="420" cy="210" r="7" fill="#d9d9de"/><circle cx="444" cy="210" r="7" fill="#d9d9de"/><circle cx="468" cy="210" r="7" fill="#d9d9de"/><circle cx="492" cy="210" r="7" fill="#d9d9de"/><circle cx="516" cy="210" r="7" fill="#d9d9de"/><circle cx="540" cy="210" r="7" fill="#d9d9de"/><circle cx="564" cy="210" r="7" fill="#d9d9de"/><circle cx="588" cy="210" r="7" fill="#d9d9de"/><circle cx="612" cy="210" r="7" fill="#d9d9de"/><circle cx="636" cy="210" r="7" fill="#d9d9de"/><circle cx="660" cy="210" r="7" fill="#d9d9de"/><circle cx="684" cy="210" r="7" fill="#d9d9de"/><circle cx="708" cy="210" r="7" fill="#d9d9de"/><circle cx="732" cy="210" r="7" fill="#a8321c"/><circle cx="516" cy="240" r="7" fill="#a8321c"/><circle cx="540" cy="240" r="7" fill="#d9d9de"/><circle cx="564" cy="240" r="7" fill="#d9d9de"/><circle cx="588" cy="240" r="7" fill="#d9d9de"/><circle cx="612" cy="240" r="7" fill="#a8321c"/><circle cx="636" cy="240" r="7" fill="#d9d9de"/>
+  <text x="36" y="350" class="big">6,191</text>
+  <text x="250" y="322" class="ser-s">riddles written by native speakers,</text>
+  <text x="250" y="348" class="ser-s">51 languages, 62 communities</text>
+  <text x="36" y="402" class="small">co-first author · MRL 2026 · under review at TACL</text>
+
+</svg>

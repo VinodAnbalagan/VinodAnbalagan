@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="DOCUNATIVE · OFFLINE DOCUMENT QA">
+  <style>
+    .mono { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; letter-spacing: 1.8px; }
+    .small { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; }
+    .big { font: 500 64px Georgia, 'Times New Roman', serif; fill: #16161a; }
+    .serif { font: 22px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+    .ser-s { font: 17px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+
+  </style>
+  <rect x="1" y="1" width="798" height="448" rx="18" fill="#fbfbfa" stroke="#e2e2e7" stroke-width="2"/>
+  <text x="36" y="52" class="mono">DOCUNATIVE · OFFLINE DOCUMENT QA</text>
+
+  <g transform="translate(60 92)">
+    <path d="M 0 0 H 170 L 220 50 V 270 H 0 Z" fill="#ffffff" stroke="#16161a" stroke-width="2"/>
+    <path d="M 170 0 V 50 H 220" fill="none" stroke="#16161a" stroke-width="2"/>
+    <g fill="#d9d9de"><rect x="24" y="80" width="150" height="10" rx="3"/><rect x="24" y="104" width="170" height="10" rx="3"/>
+    <rect x="24" y="128" width="120" height="10" rx="3"/><rect x="24" y="170" width="160" height="10" rx="3"/><rect x="24" y="194" width="140" height="10" rx="3"/></g>
+    <rect x="22" y="166" width="164" height="18" rx="3" fill="none" stroke="#a8321c" stroke-width="2"/>
+  </g>
+  <g transform="translate(340 96)">
+    <rect width="420" height="70" rx="12" fill="#ffffff" stroke="#e2e2e7"/>
+    <text x="20" y="44" class="serif">中文 · हिन्दी · Polski → your language</text>
+    <rect y="90" width="420" height="70" rx="12" fill="#ffffff" stroke="#a8321c" stroke-width="2"/>
+    <text x="20" y="134" class="serif">answer, with the source quote</text>
+    <text x="20" y="200" class="small">trust score from mDeBERTa verification</text>
+    <text style="fill:#a8321c" x="20" y="226" class="small">nothing leaves the device</text>
+  </g>
+  <text x="340" y="402" class="small">9,000+ evaluations · pipeline lead, 7-person team</text>
+
+</svg>
