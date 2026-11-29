@@ -1,39 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Vinod Anbalagan. World models and robot learning.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="Vinod Anbalagan. World models and robot learning.">
   <style>
     .name { font: 500 54px Georgia, 'Times New Roman', serif; fill: #16161a; letter-spacing: -0.5px; }
     .tag  { font: 22px Georgia, 'Times New Roman', serif; fill: #4a4a50; font-style: italic; }
     .mono { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; letter-spacing: 2.2px; }
-    .ring { fill: none; stroke: #d9d9de; stroke-width: 1.4; }
-    .ring.r2 { animation: breathe 6s ease-in-out infinite; }
-    .ring.r3 { animation: breathe 6s ease-in-out infinite .6s; }
-    .ring.r4 { animation: breathe 6s ease-in-out infinite 1.2s; }
-    .dream { fill: none; stroke: #a8321c; stroke-width: 1.6; stroke-dasharray: 5 6; animation: flow 3s linear infinite; opacity: .75; }
-    @keyframes breathe { 0%,100% { opacity: .45 } 50% { opacity: 1 } }
-    @keyframes flow { to { stroke-dashoffset: -44 } }
   </style>
-  <rect x="1" y="1" width="1198" height="298" rx="18" fill="#ffffff" stroke="#e9e9ec" stroke-width="2"/>
-
-  <!-- text -->
-  <text x="64" y="104" class="mono">WORLD MODELS · ROBOT LEARNING · TORONTO</text>
-  <text x="62" y="170" class="name">Vinod Anbalagan</text>
-  <text x="64" y="214" class="tag">Learning models of the world, and using them to act.</text>
-
-  <!-- raked garden: rings around a stone, an agent circling, and its imagined path -->
-  <g transform="translate(985 150)">
-    <ellipse class="ring" rx="150" ry="92"/>
-    <ellipse class="ring r4" rx="122" ry="74"/>
-    <ellipse class="ring r3" rx="94" ry="56"/>
-    <ellipse class="ring r2" rx="66" ry="39"/>
-    <ellipse rx="34" ry="20" fill="#2a2a30"/>
-    <ellipse rx="34" ry="20" fill="none" stroke="#6f7f5f" stroke-width="5" opacity=".55"/>
-    <path id="orbit" d="M 108 0 A 108 65 0 1 1 -108 0 A 108 65 0 1 1 108 0" fill="none"/>
-    <!-- the agent, with a short imagined path running ahead of it -->
-    <g>
-      <path class="dream" d="M 10 0 C 30 0, 48 -6, 66 -16"/>
-      <circle r="7" fill="#a8321c"/>
-      <animateMotion dur="16s" repeatCount="indefinite" rotate="auto">
-        <mpath href="#orbit"/>
-      </animateMotion>
-    </g>
-  </g>
+  <rect x="1" y="1" width="1198" height="228" rx="18" fill="#ffffff" stroke="#e9e9ec" stroke-width="2"/>
+  <text x="600" y="72" text-anchor="middle" class="mono">WORLD MODELS · ROBOT LEARNING · TORONTO</text>
+  <text x="600" y="138" text-anchor="middle" class="name">Vinod Anbalagan</text>
+  <text x="600" y="180" text-anchor="middle" class="tag">Learning models of the world, and using them to act.</text>
 </svg>
