@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://vinodanbalagan.vercel.app/"><img src="assets/header.svg" alt="Vinod Anbalagan. World models, memory and robot learning. Toronto." width="100%"></a>
+  <a href="https://vinodanbalagan.vercel.app/"><img src="assets/header.svg" alt="Vinod Anbalagan. World models and robot learning. Toronto." width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   <a href="https://vinodanbalagan.substack.com"><img src="https://img.shields.io/badge/The%20Meta%20Gradient-1f2328?style=flat-square&logo=substack&logoColor=white" alt="The Meta Gradient on Substack"></a>
 </p>
 
-I work on **world models as the basis for robot control**, and especially on memory: what a planning agent needs to remember, and how to keep that memory small enough to plan in real time. Along the way I audit what models really learned, from benchmarks across 51 languages to what unlearning actually removes.
+I work on **world models and robot learning**: how an agent learns a model of the world, and how it uses that model to plan and act. I want to explore different world-model architectures and learning algorithms, and test them on robots. Along the way I audit what models really learned, from benchmarks across 51 languages to what unlearning actually removes.
 
 Before ML, I spent ten years forecasting demand in warehouses and grocery stores, a crude way of modelling a world that keeps surprising you. I learned machine learning trying to understand why those models failed.
 
