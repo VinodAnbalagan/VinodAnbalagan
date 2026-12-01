@@ -78,7 +78,7 @@ Ask about a foreign-language document in your own language and get answers with 
 <sub>A three-part series on world models, from PlaNet to V-JEPA 2.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vinodanbalagan.substack.com/p/freezing-the-noise"><img src="https://substackcdn.com/image/fetch/w_600,h_360,c_fill,f_auto,q_auto:good,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49de1f00-a8a7-468c-86b0-f09e8d2e2e95_880x475.gif" alt="" width="100%"></a>
+<a href="https://vinodanbalagan.substack.com/p/freezing-the-noise"><img src="assets/freezing-the-noise.gif" alt="" width="100%"></a>
 <b><a href="https://vinodanbalagan.substack.com/p/freezing-the-noise">Freezing the Noise</a></b><br>
 <sub>How one line of algebra made sampling differentiable.</sub>
 </td>
@@ -91,10 +91,25 @@ Ask about a foreign-language document in your own language and get answers with 
 <summary><b>Datasets and models</b></summary>
 <br>
 
+**Chart reasoning** (Gridline & Prism, AutoScientist Challenge)
 - [chart-reasoning-verified](https://huggingface.co/datasets/vinod-anbalagan/chart-reasoning-verified) · 7,500 chart-reasoning rows rendered from known ground truth, with an independent verifier and abstention cases
+- [adaption-charts-p2-gold](https://huggingface.co/datasets/vinod-anbalagan/adaption-charts-p2-gold) · 3,803 verified chart QA rows across 7 chart types: a correct-by-construction synthetic core plus 98 questions hand-written from real dashboards
+- [gridline-chartqa](https://huggingface.co/datasets/vinod-anbalagan/gridline-chartqa) · the training set behind Gridline
+- [adaption-prism](https://huggingface.co/datasets/vinod-anbalagan/adaption-prism) · 5,951 rows: Gridline's data adapted and translated into four more languages, behind Prism
+- Models: [Gridline](https://huggingface.co/vinod-anbalagan/gridline) and [Prism](https://huggingface.co/vinod-anbalagan/prism) · LoRA fine-tunes of vision-language models for chart QA
+
+**Unlearning audit** (Where Does Forgotten Knowledge Go?)
+- [tiny-aya-fictional-facts-en-ta](https://huggingface.co/datasets/vinod-anbalagan/tiny-aya-fictional-facts-en-ta) · 96 facts about invented people in English and Tamil, so no pretrained model can already know them
+- [unlearn-audit-tiny-aya-logs](https://huggingface.co/datasets/vinod-anbalagan/unlearn-audit-tiny-aya-logs) · every run, generation and blind audit, failed attempts included
+- [Models](https://huggingface.co/collections/vinod-anbalagan/where-does-forgotten-knowledge-go-models-6af482145d0cf8e6a2efd8f9) · the taught model, three unlearned models, and a Jacobian lens for Tiny Aya
+
+**Agriculture and table QA**
 - [Tamil Agricultural Advisory QA](https://huggingface.co/datasets/vinod-anbalagan/tamil-agri-advisory-qa) · 187 curated records, Grade A (9.4/10), honorary recognition from Sara Hooker
 - [Indian Agricultural Advice, 11 languages](https://huggingface.co/datasets/vinod-anbalagan/indian-agri-advice-multilingual) · 718 records filtered with regex plus LLM-as-judge
-- [Llama-3.2-3B table QA](https://huggingface.co/vinod-anbalagan/Llama-3.2-3B-marketing-spend-revenue-qa) · LoRA fine-tune for table-grounded question answering
+- [Marketing Spend & Revenue QA](https://huggingface.co/datasets/vinod-anbalagan/adaption-marketing-spend-revenue-qa) · table-grounded QA with answers exact by construction, and the [Llama-3.2-3B LoRA](https://huggingface.co/vinod-anbalagan/Llama-3.2-3B-marketing-spend-revenue-qa) trained on it
+
+**Instruction-tuning sets** (Adaption Labs data platform)
+- [Python standard-library functions](https://huggingface.co/datasets/vinod-anbalagan/adaption-python-stdlib-doctest-functions) (651, each with executable doctests) · [Arithmetic and algebra word problems](https://huggingface.co/datasets/vinod-anbalagan/adaption-arithmetic-algebra-word-problems) (771, step-by-step) · [English translation pairs](https://huggingface.co/datasets/vinod-anbalagan/adaption-english-multilingual-translation-pairs) (1,000, into Spanish, French, Hindi, Swahili and Tamil)
 
 </details>
 
@@ -117,7 +132,9 @@ Ask about a foreign-language document in your own language and get answers with 
 <summary><b>Background</b></summary>
 <br>
 
-MASc, Electronic & Computer Science Engineering, University of Windsor · BE, Electronics & Communication Engineering, Anna University · Machine Learning Foundations, University of Toronto (2025)
+- MASc, Electronic & Computer Science Engineering, University of Windsor
+- BE, Electronics & Communication Engineering, Anna University
+- Machine Learning Foundations, University of Toronto (2025)
 
 <sub>Cohere Labs ML Summer School 2026 · Wolfram ML Statistical Foundations · NVIDIA AI Infrastructure & Operations · Stanford Online ML Specialization · Azure AI-900 · OpenEDG Python Institute</sub>
 
