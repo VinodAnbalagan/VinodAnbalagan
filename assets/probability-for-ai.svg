@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="PROBABILITY FOR AI · STANFORD · COURSE PORTFOLIO">
+  <style>
+    .mono { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; letter-spacing: 1.8px; }
+    .small { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b8b92; }
+    .big { font: 500 64px Georgia, 'Times New Roman', serif; fill: #16161a; }
+    .ser-s { font: 17px Georgia, 'Times New Roman', serif; fill: #4a4a50; }
+    .post { animation: breathe 3.2s ease-in-out infinite alternate; transform-origin: 520px 330px; }
+    @keyframes breathe { from { transform: scaleY(.9) } to { transform: scaleY(1.04) } }
+  </style>
+  <rect x="1" y="1" width="798" height="448" rx="18" fill="#fbfbfa" stroke="#e2e2e7" stroke-width="2"/>
+  <text x="36" y="52" class="mono">PROBABILITY FOR AI · STANFORD · PORTFOLIO</text>
+  <text x="36" y="140" class="big">P(θ | data)</text>
+  <text x="38" y="176" class="ser-s">from counting outcomes to training a neural network</text>
+  <line x1="40" y1="330" x2="764" y2="330" stroke="#e2e2e7" stroke-width="1.5"/>
+  <path d="M 40 328 C 200 326, 260 250, 400 250 S 600 326, 764 328" fill="none" stroke="#8b8b92" stroke-width="2.2" stroke-dasharray="6 6"/>
+  <text x="80" y="300" class="small">prior</text>
+  <path class="post" d="M 380 330 C 460 328, 480 210, 520 210 S 580 328, 660 330" fill="#a8321c" fill-opacity=".08" stroke="#a8321c" stroke-width="2.6"/>
+  <text x="560" y="230" class="ser-s" style="fill:#a8321c">posterior</text>
+  <text x="36" y="372" class="small">conditional probability · random variables · MLE</text>
+  <text x="36" y="396" class="small">logistic regression · neural networks · evaluation</text>
+  <text x="36" y="420" class="small" style="fill:#a8321c">final project: Trust Horizon</text>
+</svg>

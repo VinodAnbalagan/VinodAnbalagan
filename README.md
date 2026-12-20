@@ -21,45 +21,54 @@ Before ML, I spent ten years forecasting demand in warehouses and grocery stores
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://pai.stanford.edu/pai1/portfolio/G3ekgNMuJEcKuLX3mMLa9ghipnv1"><img src="assets/probability-for-ai.svg" alt="Probability for AI: a prior and a posterior curve, and the course topics" width="100%"></a>
+<h3><a href="https://pai.stanford.edu/pai1/portfolio/G3ekgNMuJEcKuLX3mMLa9ghipnv1">Probability for AI · Stanford</a></h3>
+My course portfolio from Stanford's Probability for AI, built on CS109: <b>the probability that modern AI rests on</b>, from conditional probability and maximum likelihood to logistic regression and neural networks. Certificate of completion, with a final project verified by course staff.<br>
+<sub><a href="https://pai.stanford.edu/pai1/portfolio/G3ekgNMuJEcKuLX3mMLa9ghipnv1">Portfolio</a> · <a href="https://pai.stanford.edu/pai1/certificate/idvoct">Certificate</a> · <a href="https://vinodanbalagan.github.io/trust-horizon/">Final project: Trust Horizon</a> · Oct to Nov 2026</sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://arxiv.org/abs/2610.29968"><img src="assets/riddles.svg" alt="CulturalRiddles: a riddle in Afaan Oromo, and 62 communities as dots" width="100%"></a>
 <h3><a href="https://arxiv.org/abs/2610.29968">CulturalRiddles</a></h3>
 A multilingual benchmark of 6,191 riddles written by native speakers in 51 languages, where <b>surface fluency and cultural understanding come apart</b>. Co-first author and cross-team lead; I built the contribution pipeline, the open release and the results dashboard.<br>
 <sub><a href="https://arxiv.org/abs/2610.29968">Paper</a> · <a href="https://huggingface.co/spaces/CohereLabsCommunity/CulturalRiddles">Dashboard</a> · <a href="https://cohere.com/research/papers/culturalriddles-2026-10-22">Blog</a> · <a href="https://github.com/Cohere-Labs-Community/CulturalRiddles">Code</a> · MRL 2026 at EMNLP · under review at TACL</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://huggingface.co/spaces/vinod-anbalagan/where-forgotten-knowledge-goes"><img src="assets/forgotten.svg" alt="Unlearning audit: a fact forgotten in English is still answered in Tamil" width="100%"></a>
 <h3><a href="https://huggingface.co/spaces/vinod-anbalagan/where-forgotten-knowledge-goes">Where Does Forgotten Knowledge Go?</a></h3>
 Did the model really forget, or just learn to hide the answer? <b>All 34 facts unlearned in English were still answered in Tamil</b>, and unlearned models leave a trace a never-learned model does not. Pre-registered, judge validated on 2,022 human labels.<br>
 <sub><a href="https://huggingface.co/spaces/vinod-anbalagan/where-forgotten-knowledge-goes">Interactive Space</a> · <a href="https://vinodanbalagan.substack.com/p/where-does-forgotten-knowledge-go">Article</a> · <a href="https://github.com/VinodAnbalagan/unlearn-audit-tiny-aya">Code</a> · <a href="https://huggingface.co/collections/vinod-anbalagan/where-does-forgotten-knowledge-go-models-6af482145d0cf8e6a2efd8f9">Models</a> · <a href="https://huggingface.co/collections/vinod-anbalagan/where-does-forgotten-knowledge-go-data-and-logs-6af48214756c4d246ff2ef18">Data and logs</a> · Lexsi Labs AI Safety Hackathon</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vinodanbalagan.github.io/trust-horizon/"><img src="assets/trust-horizon.svg" alt="Trust Horizon: a world model's dream drifting away from reality, with a gap chart crossing a break line" width="100%"></a>
 <h3><a href="https://vinodanbalagan.github.io/trust-horizon/">Trust Horizon</a></h3>
 When do world-model dreams break? Over 1,200 dreams, a world model's own uncertainty signals proved <b>good alarms, not forecasts</b>: they rank risky tasks (0.84) but give no warning before the median break, and on unseen tasks 86% of dreams break.<br>
-<sub><a href="https://vinodanbalagan.github.io/trust-horizon/">Interactive explainer</a> · <a href="https://github.com/VinodAnbalagan/trust-horizon">Code</a> · Stanford probability for AI, final project</sub>
+<sub><a href="https://vinodanbalagan.github.io/trust-horizon/">Interactive explainer</a> · <a href="https://github.com/VinodAnbalagan/trust-horizon">Code</a> · Stanford Probability for AI, final project</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vinodanbalagan.github.io/notch/"><img src="assets/notch.svg" alt="Notch: regret values for re-planning with another seed, for episodes where nothing happened, and for teleported episodes" width="100%"></a>
 <h3><a href="https://vinodanbalagan.github.io/notch/">Notch</a> <sub><sup>· case study</sup></sub></h3>
 Can a planner's changes of plan mark what a robot should remember? After reproducing LeWorldModel, I tested it with randomised teleports and seed probes: plan change <b>detects real events (AUROC 0.93) but mostly tracks the planner's own noise and uncertainty</b>. Reported as a negative result, with the mechanism explained.<br>
 <sub><a href="https://vinodanbalagan.github.io/notch/">Write-up</a> · <a href="https://github.com/VinodAnbalagan/notch">Code and data</a> · independent research</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://huggingface.co/vinod-anbalagan/gridline"><img src="assets/gridline.svg" alt="Gridline and Prism: a bar chart with a truncated axis, and win rate falling from 62 to 24 percent" width="100%"></a>
 <h3><a href="https://huggingface.co/vinod-anbalagan/gridline">Gridline & Prism</a></h3>
 What does a win rate actually measure? LoRA fine-tunes for chart QA on correct-by-construction data. With the base model fixed, <b>win rate fell from 62% to 24% as test charts got harder</b>: part of the metric measures how easy you made your own test set.<br>
 <sub><a href="https://huggingface.co/vinod-anbalagan/gridline">Gridline</a> · <a href="https://huggingface.co/vinod-anbalagan/prism">Prism</a> · <a href="https://huggingface.co/datasets/vinod-anbalagan/gridline-chartqa">Dataset v1</a> · <a href="https://huggingface.co/datasets/vinod-anbalagan/adaption-charts-p2-gold">Dataset v2</a> · 2nd place, Adaption Labs AutoScientist</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/docunative-AI/docunative"><img src="assets/docunative.svg" alt="DocuNative: a document answered in your own language, offline" width="100%"></a>
 <h3><a href="https://github.com/docunative-AI/docunative">DocuNative</a></h3>
 Ask about a foreign-language document in your own language and get answers with source quotes and a trust score, <b>with nothing leaving the device</b>. 9,000+ evaluations showed embedding quality, not the LLM, was the bottleneck.<br>
 <sub><a href="https://github.com/docunative-AI/docunative">Code</a> · <a href="https://vinodanbalagan.substack.com/p/on-building-offline-ai-for-people">Write-up</a> · Cohere Expedition Hackathon, pipeline lead</sub>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -136,7 +145,7 @@ Ask about a foreign-language document in your own language and get answers with 
 - BE, Electronics & Communication Engineering, Anna University
 - Machine Learning Foundations, University of Toronto (2025)
 
-<sub>Cohere Labs ML Summer School 2026 · Wolfram ML Statistical Foundations · NVIDIA AI Infrastructure & Operations · Stanford Online ML Specialization · Azure AI-900 · OpenEDG Python Institute</sub>
+<sub>Stanford Probability for AI 2026 · Cohere Labs ML Summer School 2026 · Wolfram ML Statistical Foundations · NVIDIA AI Infrastructure & Operations · Stanford Online ML Specialization · Azure AI-900 · OpenEDG Python Institute</sub>
 
 </details>
 
